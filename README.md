@@ -22,4 +22,5 @@ conda activate MediBot
 ### STEP 02: Install the requirements
 ```bash
 pip install -r requirements.txt
+
 ```
